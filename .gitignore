@@ -1,0 +1,7 @@
+/target/
+/轻印画布.exe
+/*.exe
+/*.pdb
+/*.log
+.DS_Store
+Thumbs.db
